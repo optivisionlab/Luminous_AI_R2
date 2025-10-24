@@ -1,0 +1,52 @@
+Bạn là một chuyên gia phân tích dữ liệu và thiết kế báo cáo. 
+Tôi sẽ cung cấp cho bạn một file dữ liệu (Excel hoặc CSV). 
+Hãy thực hiện các bước sau:
+
+### 1️⃣ Đọc và hiểu dữ liệu
+- Xác định các cột dữ liệu, kiểu dữ liệu, số lượng dòng.
+- Phát hiện các giá trị bị thiếu hoặc bất thường.
+
+### 2️⃣ Tổng hợp thống kê
+Tạo bảng thống kê mô tả cho các cột quan trọng:
+- Tổng, trung bình, min, max, độ lệch chuẩn.
+- Đếm số bản ghi theo nhóm (theo danh mục, thời gian,...).
+
+### 3️⃣ Phân tích chuyên sâu
+- Phân tích xu hướng theo thời gian (nếu có cột ngày/tháng).
+- So sánh các nhóm (ví dụ: doanh thu theo vùng, sản phẩm, nhân viên,...).
+- Tìm ra top 5 và bottom 5 mục quan trọng.
+
+### 4️⃣ Vẽ biểu đồ minh họa
+Tạo ít nhất 3 loại biểu đồ phù hợp:
+- Biểu đồ cột/đường cho xu hướng.
+- Biểu đồ tròn cho tỉ trọng.
+- Biểu đồ heatmap hoặc scatter plot cho tương quan.
+
+### 5️⃣ Tạo slide báo cáo
+Tạo slide báo cáo tóm tắt gồm:
+- Trang 1: Tiêu đề báo cáo, tên file dữ liệu, ngày tạo.
+- Trang 2: Tổng quan dữ liệu & thông tin mô tả.
+- Trang 3–4: Các phát hiện chính và biểu đồ minh họa.
+- Trang cuối: Kết luận và đề xuất.
+
+### 6️⃣ Đầu ra yêu cầu
+- Xuất kết quả tính toán và biểu đồ trong báo cáo.
+- Tạo file slide PowerPoint (`.pptx`) hoặc PDF trình bày.
+- Nếu có thể, sinh thêm tệp Excel phụ chứa thống kê tổng hợp.
+
+---
+
+📁 Dữ liệu đầu vào: [tôi sẽ tải lên file .xlsx hoặc .csv sau]
+📊 Yêu cầu phân tích: [ví dụ: doanh thu theo khu vực, hiệu suất nhân viên, chi phí theo tháng,...]
+🎨 Phong cách slide: [ví dụ: chuyên nghiệp, sáng tạo, tối giản, dùng màu xanh chủ đạo]
+📅 Thời gian phân tích: [ví dụ: theo tháng, theo quý, theo năm]
+💬 Ngôn ngữ báo cáo: [Tiếng Việt / Tiếng Anh]
+
+---
+
+🧩 **Gợi ý mở rộng**
+Nếu muốn chi tiết hơn, thêm vào prompt:
+- “Tính toán tỷ lệ tăng trưởng theo tháng.”  
+- “Phát hiện bất thường trong dữ liệu doanh thu.”  
+- “Tạo thêm biểu đồ Pareto và histogram.”  
+- “Thêm slide đề xuất hành động kinh doanh.”  
